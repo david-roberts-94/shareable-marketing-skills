@@ -32,6 +32,8 @@ A row with `"answer":null` is a waiting card. Use `null` for a number you don't 
 
 ## Search
 
+Give each agent the full path of the `content-factory` folder, since its paths start there.
+
 1. Start an agent and tell it to read `.claude/skills/find-content/finder.md` and follow it. It
    leaves its finds in `discovery/found.jsonl`.
 2. Start a second, fresh agent and tell it to follow `.claude/skills/find-content/ranker.md`. It

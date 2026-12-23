@@ -46,6 +46,12 @@ Open your `content-factory` folder in the Code tab and type `/find-content`. You
 The reason matters more than the yes or no. "No, it's boring" teaches it little. "No, this is for
 accountants, not for the people who hire them" teaches it a lot.
 
+## What it costs
+
+In our test, setup and the first 12 cards used about 140 Klint credits, and each later search about
+100. A new account's free credits cover setup and several searches. Klint never charges you
+automatically.
+
 ## What's in your folder
 
 ```text
@@ -64,7 +70,7 @@ Back up `corpus.jsonl`. It is the one file you can't get back.
 ## Instructions for Claude
 
 Copy everything in this folder's `skill/` folder to `~/.claude/skills/setup-content-discovery/`,
-keeping its subfolders. Then read the `SKILL.md` you copied and follow it.
+keeping its subfolders. Replace an older copy if there is one. Then read the `SKILL.md` you copied and follow it.
 
 Made by [David Roberts](https://www.instagram.com/davi.d_roberts/), co-founder of
 [Klint](https://tryklint.ai).

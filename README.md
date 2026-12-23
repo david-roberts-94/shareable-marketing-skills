@@ -18,4 +18,4 @@ Free, ready-to-use marketing skills for Claude. Download one, upload it to Claud
 
 Each skill's folder has a README with the full steps, what it costs, and an example.
 
-**Packs for Claude Code** (such as the AI Video Factory) install differently: unzip them and follow the prompts in their README.
+**Skills for Claude Code** install differently. For the AI Video Factory, unzip it and follow the prompts in its README. For Setup Content Discovery, paste the line in [its README](setup-content-discovery/#set-it-up).
